@@ -1,0 +1,38 @@
+# Fenske Equipment
+
+> Demonstration website for Fenske Equipment, a heavy-equipment dealer. The yard is organized as enamel color chips, one per category. Every unit shows a sample price. The only commerce action is Request a Quote. There is no cart and no checkout. Prices, hours, and stock are sample figures, not offers. Phone, email, and street address are placeholders.
+
+## Canonical site
+
+https://beinsightllc.github.io
+
+This is the live site. Phone, email, and the street address on the pages are still placeholders.
+
+## Pages
+
+- [Yard](https://beinsightllc.github.io/): Category fan. Open a chip to see the lead machine, its sample price, and Request a Quote.
+- [Pricing sheet](https://beinsightllc.github.io/pricing): Full inventory with visible prices. Search, category, condition, price range, and sort all work in the browser.
+- [Compare](https://beinsightllc.github.io/compare): Side-by-side specs for up to three marked machines.
+- [Request a quote](https://beinsightllc.github.io/quote): Files a quote in the browser and shows a confirmation reference. Nothing is sent to a server.
+- [About the yard](https://beinsightllc.github.io/about): How the sheet and the quote work.
+- [The desk](https://beinsightllc.github.io/contact): Placeholder phone, email, and address.
+
+## Categories
+
+- [Excavators](https://beinsightllc.github.io/category/excavators)
+- [Wheel loaders](https://beinsightllc.github.io/category/wheel-loaders)
+- [Dozers](https://beinsightllc.github.io/category/dozers)
+- [Skid steers](https://beinsightllc.github.io/category/skid-steers)
+- [Telehandlers](https://beinsightllc.github.io/category/telehandlers)
+- [Graders](https://beinsightllc.github.io/category/graders)
+- [Haul trucks](https://beinsightllc.github.io/category/haul-trucks)
+- [Compactors](https://beinsightllc.github.io/category/compactors)
+
+Each machine has its own page under /equipment/.
+
+## Facts that must not be upgraded
+
+- Sample prices are not offers to sell.
+- Contact details are placeholders: (555) 010-0148, quotes@example.com, 1400 Sample Yard Road, Placeholder.
+- No staff member is named because none is claimed.
+- A filed quote stays in the browser. The reference is not a server confirmation.
